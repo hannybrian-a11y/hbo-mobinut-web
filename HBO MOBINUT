@@ -1,0 +1,18 @@
+hbo-mobinut-web/
+│
+├── app/
+│   ├── page.tsx
+│   ├── layout.tsx
+│
+├── components/
+│   ├── ClientList.tsx
+│   ├── Messages.tsx
+│   ├── BMICalculator.tsx
+│
+├── lib/
+│   └── firebase.ts
+│
+├── package.json
+├── tailwind.config.js
+├── tsconfig.json
+├── next.config.js
